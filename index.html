@@ -122,7 +122,7 @@ section{position:relative}
 .s-cnt-l{font:500 9.5px var(--fm);letter-spacing:.22em;color:var(--ink60);margin-bottom:2vh}
 .s-cnt-l b{color:var(--accent);font-weight:500}
 #cnt{font:600 clamp(3.4rem,12.5vw,11.5rem)/0.92 var(--fm);letter-spacing:-.05em;font-variant-numeric:tabular-nums;transition:color .4s}
-#cnt.virt{color:var(--accent-deep)}
+#cnt.cnt-acc{color:var(--accent-deep)}
 #stg{font:400 9px var(--fm);letter-spacing:.24em;color:var(--ink45);margin-top:1.6vh}
 #sNote{max-width:26ch;font:500 clamp(1.15rem,1.8vw,1.5rem)/1.35 var(--fd);color:var(--ink80);transition:opacity .5s,transform .5s}
 #sNote.off{opacity:0;transform:translateY(-14px)}
@@ -264,7 +264,7 @@ footer b{color:var(--ink60);font-weight:500;font-variant-numeric:tabular-nums}
 #dbg .r b{color:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
 #dbg .esc{margin-top:12px;color:var(--ink45)}
 </style>
-<noscript><style>#loader,#cur{display:none}</style></noscript>
+<noscript><style>#loader,#cur{display:none} body,a,button,.pillar,.lbl{cursor:auto!important}</style></noscript>
 <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script>
 <script>
 /*!
@@ -561,11 +561,11 @@ var k="1.1.14";function w(r,t,e){return Math.max(r,Math.min(t,e))}function _(r,t
   <!-- CONTACT -->
   <section id="contact" aria-label="Contact">
     <div class="kick"><span class="idx">08</span><span>CONTACT</span><span class="rule"></span><span class="rt">SYSTEM ONLINE</span></div>
-    <h1 class="c-h1">
+    <h2 class="c-h1">
       <span class="mask"><span class="mi">LET'S BUILD</span></span>
       <span class="mask"><span class="mi">SOMETHING</span></span>
       <span class="mask"><span class="mi"><span class="acc">DIFFICULT.</span></span></span>
-    </h1>
+    </h2>
     <p class="c-avail" data-reveal>AVAILABLE FOR - PRODUCT ENGINEERING · FULL-STACK DEVELOPMENT · ARCHITECTURE · CLOUD / DEVOPS · AI SYSTEMS · REAL-TIME APPLICATIONS · PERFORMANCE ENGINEERING · TECHNICAL CONSULTING</p>
     <div class="cta-row">
       <a class="btn pri mag" data-cursor="WRITE" href="mailto:ghoofy.321@gmail.com?subject=Let%27s%20build%20something%20difficult"><span>START A CONVERSATION →</span></a>
@@ -641,7 +641,7 @@ const camera=new THREE.PerspectiveCamera(MOBILE?60:50,iw/ih,.1,420);
 /* shared interaction state — every scroll-driven value lives here */
 const S={
   cx:0,cy:.6,cz:9.6, tx:0,ty:0,tz:0,               // camera pos / lookAt
-  heroA:1, labelA:0, assemble:0, coreReveal:0, coreWireA:.5, coreS:.55, pulse:0,
+  heroA:1, labelA:0, assemble:0, coreReveal:0, coreWireA:.5, coreS:.55, pulse:0, coreAmp:0,
   gFieldA:0, density:.0008, winOn:0, winA:0,
   gDataA:0, idxRing:0, cache:0, arc:0, flow:0, queryT:0, agg:0, resultP:0,
   gEvtA:0, pktT:0, c1:0,c2:0,c3:0, split:0, evtLabelA:0,
@@ -1099,8 +1099,10 @@ heroTl.to(S,{assemble:1,duration:.4},.08)
   .to(S,{cx:5.5,cy:-9,cz:-12,tx:0,ty:.5,tz:0,duration:.14,ease:'power1.inOut'},.88);
 
 /* ENGINEER — orbit the live architecture */
-gsap.to(S,{cx:-7.5,cy:-6.5,cz:-13,tx:0,ty:.3,tz:0,ease:'none',
-  scrollTrigger:{trigger:'#engineer',start:'top bottom',end:'bottom top',scrub:.6,invalidateOnRefresh:true}});
+/* ENGINEER — was: gsap.to(S,{cx:-7.5,...}) */
+gsap.fromTo(S,{cx:5.5,cy:-9,cz:-12,tx:0,ty:.5,tz:0},
+  {cx:-7.5,cy:-6.5,cz:-13,tx:0,ty:.3,tz:0,ease:'none',
+   scrollTrigger:{trigger:'#engineer',start:'top bottom',end:'bottom top',scrub:.6,invalidateOnRefresh:true}});
 
 /* SCALE — 1K → 1M → virtualization */
 const cnt={v:1};
@@ -1111,7 +1113,7 @@ function scaleUI(p){
   stgEl.textContent=['01 — SEED','02 — 10³ SAMPLE','03 — 10⁵ GROWTH','04 — 10⁶ SATURATION','05 — VIRTUALIZATION'][stage];
   const virt=p>=.58;
   cntLEl.textContent=virt?'RENDERED':'RECORDS';
-  cntEl.classList.toggle('virt',virt);
+  cntEl.classList.toggle('cnt-acc',virt);
   $('#virt').classList.toggle('on',p>.6);
   $('#sNote').classList.toggle('off',p>.6);
   $('#stgR').textContent=virt?'WINDOWED VIEWPORT':'STRESS FIELD';
@@ -1119,7 +1121,9 @@ function scaleUI(p){
 const scaleTl=gsap.timeline({defaults:{ease:'none'},
   scrollTrigger:{trigger:'#scale',start:'top top',end:()=>'+='+IH()*4,scrub:.5,pin:true,
     anticipatePin:1,invalidateOnRefresh:true,onUpdate:s=>scaleUI(s.progress)}});
-scaleTl.to(S,{cx:0,cy:-58,cz:-34,tx:0,ty:-70,tz:-60,duration:.08,ease:'power1.inOut'},0)
+/* SCALE — first tween of scaleTl, was: .to(S,{cx:0,cy:-58,...},0) */
+scaleTl.fromTo(S,{cx:-7.5,cy:-6.5,cz:-13,tx:0,ty:.3,tz:0},
+  {cx:0,cy:-58,cz:-34,tx:0,ty:-70,tz:-60,duration:.08,ease:'power1.inOut'},0)
   .to(S,{heroA:0,duration:.05},0)
   .to(S,{gFieldA:1,duration:.06},0)
   .to(cnt,{v:1000,duration:.14,onUpdate:()=>cntEl.textContent=wCnt()},.02)
@@ -1144,7 +1148,9 @@ function dataUI(p){
 gsap.timeline({defaults:{ease:'none'},
   scrollTrigger:{trigger:'#data',start:'top top',end:()=>'+='+IH()*3,scrub:.5,pin:true,
     anticipatePin:1,invalidateOnRefresh:true,onUpdate:s=>dataUI(s.progress)}})
-  .to(S,{cx:0,cy:-39,cz:-136,tx:1,ty:-40.5,tz:-168,duration:.1,ease:'power1.inOut'},0)
+  /* DATA — first tween of dataTl, was: .to(S,{cx:0,cy:-39,...},0) */
+  .fromTo(S,{cx:0,cy:-49,cz:6,tx:0,ty:-72,tz:-58},
+    {cx:0,cy:-39,cz:-136,tx:1,ty:-40.5,tz:-168,duration:.1,ease:'power1.inOut'},0)
   .to(S,{gFieldA:0,duration:.05},0)
   .to(S,{gDataA:1,duration:.08},.04)
   .to(S,{flow:1,duration:.14},.06)
@@ -1165,7 +1171,9 @@ const evtTl=gsap.timeline({defaults:{ease:'none'},
     anticipatePin:1,invalidateOnRefresh:true,onUpdate:s=>evtUI(s.progress)}});
 evtTl.to(S,{gDataA:0,duration:.05},0)
   .to(S,{gEvtA:1,duration:.08},.02)
-  .to(S,{cx:-9,cy:-38,cz:-234,tx:-8,ty:-40,tz:-258,duration:.09,ease:'power1.inOut'},0)
+  /* EVENTS — first tween of evtTl, was: .to(S,{cx:-9,cy:-38,...},0) */
+  .fromTo(S,{cx:0,cy:-38.5,cz:-146,tx:1,ty:-40.5,tz:-168},
+    {cx:-9,cy:-38,cz:-234,tx:-8,ty:-40,tz:-258,duration:.09,ease:'power1.inOut'},0)
   .to(S,{evtLabelA:1,duration:.06},.06)
   .to(S,{pktT:1,duration:.3,ease:'power1.inOut'},.1)
   .to(S,{cx:-2.5,tx:1,duration:.35},.1)
@@ -1184,8 +1192,10 @@ if(!MOBILE){
   const workTween=gsap.to(track,{x:()=>-dist(),ease:'none',
     scrollTrigger:{trigger:'#work',start:'top top',end:()=>'+='+dist(),scrub:.5,pin:true,
       anticipatePin:1,invalidateOnRefresh:true}});
-  gsap.to(S,{cx:12,cy:-38,cz:-262,tx:16,ty:-40,tz:-285,ease:'none',
-    scrollTrigger:{trigger:'#work',start:'top top',end:()=>'+='+dist(),scrub:.6,invalidateOnRefresh:true}});
+  /* WORK (desktop) — was: gsap.to(S,{cx:12,...}) */
+gsap.fromTo(S,{cx:5.5,cy:-37.5,cz:-234,tx:6,ty:-40,tz:-257},
+  {cx:12,cy:-38,cz:-262,tx:16,ty:-40,tz:-285,ease:'none',
+   scrollTrigger:{trigger:'#work',start:'top top',end:()=>'+='+dist(),scrub:.6,invalidateOnRefresh:true}});
   $$('.panel').forEach(p=>{
     gsap.fromTo(p.querySelector('.p-in'),{x:90},{x:-90,ease:'none',
       scrollTrigger:{trigger:p,containerAnimation:workTween,start:'left right',end:'right left',scrub:true}});
@@ -1201,11 +1211,11 @@ function thinkUI(p){
 const thinkTl=gsap.timeline({defaults:{ease:'none'},
   scrollTrigger:{trigger:'#think',start:'top top',end:()=>'+='+IH()*2.2,scrub:.5,pin:true,
     anticipatePin:1,invalidateOnRefresh:true,onUpdate:s=>thinkUI(s.progress)}});
-thinkTl.to(S,{gEvtA:0,evtLabelA:0,duration:.05},0)
-  .to(S,{cx:0,cy:-39.5,cz:-296,tx:0,ty:-40,tz:-318,duration:.1,ease:'power1.inOut'},0)
+/* THINK — first tween of thinkTl, was: .to(S,{cx:0,cy:-39.5,...},0) */
+thinkTl.fromTo(S,{cx:12,cy:-38,cz:-262,tx:16,ty:-40,tz:-285},
+  {cx:0,cy:-39.5,cz:-296,tx:0,ty:-40,tz:-318,duration:.1,ease:'power1.inOut'},0)
   .to(S,{gThinkA:1,duration:.08},.02)
   .to('#opt1',{opacity:1,y:0,duration:.05},.06)
-  .to(S,{cDraw0:1,duration:0},0);
 /* draw reveal via a proxy object */
 const cProxy={d:[0,0,0,0]};
 thinkTl.to(cProxy,{'d[0]':1,duration:.22},.06)
@@ -1213,25 +1223,28 @@ thinkTl.to(cProxy,{'d[0]':1,duration:.22},.06)
   .to(cProxy,{'d[1]':1,duration:.22},.22)
   .to('#opt3',{opacity:1,y:0,duration:.05},.38)
   .to(cProxy,{'d[2]':1,duration:.22},.38)
-  .to(S,{cFade0:.07,duration:.15},.3)
+  .to(S,{'cFade[0]':.07,duration:.15},.3)
   .to('#opt4',{opacity:1,y:0,duration:.05},.56)
   .to(cProxy,{'d[3]':1,duration:.3},.56)
-  .to(S,{cFade2:.07,duration:.15},.62)
+  .to(S,{'cFade[2]':.07,duration:.15},.62)
   .to(S,{tube:1,duration:.28},.58)
   .to(S,{cx:1.2,duration:.9},.08)
   .to(S,{core2A:1,duration:.16},.82)
   .to(S,{cx:.5,cz:-301,tx:.6,duration:.18},.82);
-Object.defineProperty(S,'cDraw0',{set:v=>{}}); // (reserved)
 
 /* ABOUT — the person; world converges */
-gsap.to(S,{cz:-306,cy:-39.8,tx:.9,duration:1,ease:'none',
-  scrollTrigger:{trigger:'#about',start:'top bottom',end:'bottom top',scrub:.6,invalidateOnRefresh:true}});
+/* ABOUT — was: gsap.to(S,{cz:-306,...}) */
+gsap.fromTo(S,{cz:-301,cy:-39.5,tx:.6},
+  {cz:-306,cy:-39.8,tx:.9,duration:1,ease:'none',
+   scrollTrigger:{trigger:'#about',start:'top bottom',end:'bottom top',scrub:.6,invalidateOnRefresh:true}});
 ScrollTrigger.create({trigger:'#about',start:'top 60%',
   onEnter:()=>firePulse(finPos),onEnterBack:()=>firePulse(finPos)});
 
 /* CONTACT — network forms behind the headline */
-gsap.to(S,{cz:-309,cy:-39.9,duration:1,ease:'none',
-  scrollTrigger:{trigger:'#contact',start:'top bottom',end:'top top',scrub:.6,invalidateOnRefresh:true}});
+/* CONTACT — was: gsap.to(S,{cz:-309,...}) */
+gsap.fromTo(S,{cz:-306,cy:-39.8},
+  {cz:-309,cy:-39.9,duration:1,ease:'none',
+   scrollTrigger:{trigger:'#contact',start:'top bottom',end:'top top',scrub:.6,invalidateOnRefresh:true}});
 ScrollTrigger.create({trigger:'#contact',start:'top 78%',
   onEnter:()=>gsap.to(S,{webA:1,duration:1.6,ease:'power2.out'}),
   onLeaveBack:()=>gsap.to(S,{webA:0,duration:.6})});
@@ -1256,7 +1269,7 @@ const railLinks=$$('#rail a');
 }));
 /* clock */
 setInterval(()=>{$('#clk').textContent=new Intl.DateTimeFormat('en-GB',
-  {timeZone:'Asia/Kararachi'.replace('arar','arar'),hour12:false,hour:'2-digit',minute:'2-digit',second:'2-digit'}).format(new Date());},1000);
+  {timeZone:'Asia/Karachi',hour12:false,hour:'2-digit',minute:'2-digit',second:'2-digit'}).format(new Date());},1000);
 /* copy email + toast */
 const toastEl=$('#toast');let toastT=null;
 function toast(msg){toastEl.textContent=msg;toastEl.classList.add('show');
@@ -1336,7 +1349,7 @@ async function boot(){
   }
   $('#fnPts').textContent=fmt(FN);$('#vPts').textContent=fmt(FN);
   $('#vWin').textContent=fmt(winCount);
-  const wait=PRM?500:2400-(performance.now()-t0);
+  const wait=PRM?300:1400-(performance.now()-t0);
   if(wait>0)await new Promise(r=>setTimeout(r,wait));
   setProg(100);
   await new Promise(r=>setTimeout(r,PRM?100:350));
@@ -1362,7 +1375,8 @@ function intro(){
 let frames=0,fAcc=0;
 function tuneQuality(){
   if(S.fps<42&&DPR>1){DPR=Math.max(1,DPR*.7);renderer.setPixelRatio(DPR);
-    fieldMat&&(fieldMat.uniforms.uPx.value=DPR);}
+    fieldMat&&(fieldMat.uniforms.uPx.value=DPR);
+    dMat.uniforms.uPx.value=DPR;}                 // ← added line
   if(S.fps<28&&fieldDraw===FN){fieldDraw=Math.floor(FN*.3);
     const g=gField.children[0];g&&g.geometry.setDrawRange(0,fieldDraw);
     $('#fnPts').textContent=fmt(fieldDraw)+' (ADAPTED)';}
@@ -1555,7 +1569,11 @@ gsap.ticker.add((time,dms)=>{
 addEventListener('resize',()=>{
   iw=innerWidth;ih=innerHeight;
   camera.aspect=iw/ih;camera.updateProjectionMatrix();
+  DPR=Math.min(devicePixelRatio||1,1.6);
+  renderer.setPixelRatio(DPR);
   renderer.setSize(iw,ih,false);
+  fieldMat&&(fieldMat.uniforms.uPx.value=DPR);
+  dMat.uniforms.uPx.value=DPR;
 });
 </script>
 </body>
