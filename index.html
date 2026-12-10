@@ -3,13 +3,75 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Muhammad Ghufran Ali - Senior Software Developer · I Build Systems</title>
-<meta name="description" content="Senior full-stack engineer building scalable products, distributed systems, cloud infrastructure, AI workflows and interactive experiences. React, Node.js, Kubernetes, AWS, distributed systems, WebGL.">
+<title>Muhammad Ghufran Ali — Senior Software Developer · I Build Systems</title>
+<meta name="description" content="Senior full-stack engineer in Lahore, Pakistan building scalable products, distributed systems, cloud infrastructure, AI workflows and interactive experiences. React, Node.js, NestJS, Kubernetes, AWS, PostgreSQL, Redis, WebGL.">
+<meta name="author" content="Muhammad Ghufran Ali">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://ghufran2508.github.io/">
 <meta name="theme-color" content="#F3F1EA">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Muhammad Ghufran Ali — Systems Portfolio">
+<meta property="og:url" content="https://ghufran2508.github.io/">
+<meta property="og:title" content="Muhammad Ghufran Ali — Senior Software Developer · I Build Systems">
+<meta property="og:description" content="Senior full-stack engineer building scalable products, distributed systems, cloud infrastructure, AI workflows and interactive experiences.">
+<meta property="og:image" content="https://ghufran2508.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="I Build Systems — Muhammad Ghufran Ali, Senior Software Developer">
+<meta property="og:locale" content="en_US">
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Muhammad Ghufran Ali — Senior Software Developer · I Build Systems">
+<meta name="twitter:description" content="Senior full-stack engineer building scalable products, distributed systems, cloud infrastructure, AI workflows and interactive experiences.">
+<meta name="twitter:image" content="https://ghufran2508.github.io/og-image.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://api.fontshare.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://unpkg.com" crossorigin>
+<link rel="modulepreload" href="https://unpkg.com/three@0.160.0/build/three.module.js" crossorigin>
 <link href="https://api.fontshare.com/v2/css?f[]=clash-display@600,500,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://ghufran2508.github.io/#webpage",
+      "url": "https://ghufran2508.github.io/",
+      "name": "Muhammad Ghufran Ali — Senior Software Developer · I Build Systems",
+      "description": "Portfolio of Muhammad Ghufran Ali, senior full-stack engineer in Lahore, Pakistan — distributed systems, cloud infrastructure, product engineering and interactive experiences.",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://ghufran2508.github.io/#website" },
+      "about": { "@id": "https://ghufran2508.github.io/#person" },
+      "primaryImageOfPage": "https://ghufran2508.github.io/og-image.png"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ghufran2508.github.io/#website",
+      "url": "https://ghufran2508.github.io/",
+      "name": "Muhammad Ghufran Ali — Systems Portfolio",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://ghufran2508.github.io/#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ghufran2508.github.io/#person",
+      "name": "Muhammad Ghufran Ali",
+      "jobTitle": "Senior Software Developer",
+      "description": "Senior full-stack engineer building scalable products, distributed systems, cloud infrastructure, AI workflows and interactive experiences.",
+      "email": "mailto:ghoofy.321@gmail.com",
+      "url": "https://ghufran2508.github.io/",
+      "image": "https://ghufran2508.github.io/og-image.png",
+      "address": { "@type": "PostalAddress", "addressLocality": "Lahore", "addressCountry": "PK" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Punjab University College of Information Technology" },
+      "sameAs": ["https://www.linkedin.com/in/m-ghufran-ali-developer/"],
+      "knowsAbout": ["Full-Stack Development","Distributed Systems","Product Engineering","React","Next.js","React Native","Node.js","NestJS","BullMQ","Redis","Kubernetes","Helm","AWS","Azure","GCP","PostgreSQL","MongoDB","OCR Pipelines","AI Agents","WebGL","Performance Engineering"]
+    }
+  ]
+}
+</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-30F9KZNDR3"></script>
 <script>
@@ -54,6 +116,8 @@ a{color:inherit;text-decoration:none}
 /* ---------- header / rail ---------- */
 #hdr{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;
   padding:18px 30px;transition:transform .55s cubic-bezier(.77,0,.18,1)}
+#hdr::before{content:'';position:absolute;inset:-1px 0 auto 0;height:110px;z-index:-1;pointer-events:none;
+  background:linear-gradient(to bottom,rgba(243,241,234,.94) 0%,rgba(243,241,234,.55) 55%,rgba(243,241,234,0) 100%)}
 #hdr.hide{transform:translateY(-120%)}
 #hdr .brand{font:600 15px var(--fd);letter-spacing:.04em;display:flex;gap:10px;align-items:baseline}
 #hdr .brand em{font:400 8.5px var(--fm);letter-spacing:.24em;color:var(--ink45);font-style:normal}
@@ -83,6 +147,9 @@ h2.big .acc, .h1 .acc{color:var(--accent)}
 main{position:relative;z-index:10}
 section{position:relative}
 .stage{height:100vh;overflow:hidden;display:grid;grid-template-rows:auto 1fr auto;padding:0 6vw 7vh}
+@supports(height:100svh){.stage{height:100svh}.work-track{height:100svh}}
+/* keep the big counter from reflowing its neighbours while it counts */
+.s-bottom>div:first-child{flex:1 1 auto;min-width:0}
 .stage .kick{align-self:start;padding-top:104px}
 @media(max-width:820px){.stage{padding:0 6vw 5vh}.stage .kick{padding-top:92px}}
 
@@ -134,8 +201,9 @@ section{position:relative}
 .virt h3{font:600 clamp(1.5rem,3.2vw,2.8rem)/1.05 var(--fd);text-transform:uppercase}
 .virt .stats{margin-top:2.6vh;border-top:1px solid var(--hair);padding-top:16px;display:grid;gap:7px;font:400 9px var(--fm);letter-spacing:.14em;color:var(--ink60)}
 .virt .stats span{display:flex;justify-content:space-between;gap:16px}
+.virt .stats i{font-style:normal;color:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
 .virt .stats b{color:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
-.foot-note{position:absolute;left:6vw;top:104px;right:6vw;display:flex;justify-content:space-between;font:400 9px var(--fm);letter-spacing:.2em;color:var(--ink45)}
+.foot-note{position:absolute;left:6vw;top:134px;right:6vw;display:flex;justify-content:space-between;font:400 9px var(--fm);letter-spacing:.2em;color:var(--ink45)}
 
 /* data */
 #data .d-left{grid-row:2/4;display:flex;flex-direction:column;justify-content:space-between;padding-bottom:2vh;max-width:520px}
@@ -156,7 +224,7 @@ section{position:relative}
 #events .e-copy{grid-row:2;max-width:560px}
 #events h2.big{font-size:clamp(1.9rem,4.4vw,4rem);max-width:16ch;margin-top:3vh}
 #events .lead{margin-top:3vh}
-.e-status{position:absolute;right:6vw;top:104px;font:500 9px var(--fm);letter-spacing:.26em;color:var(--accent)}
+.e-status{position:absolute;right:6vw;top:134px;font:500 9px var(--fm);letter-spacing:.26em;color:var(--accent)}
 #log{grid-row:3;display:flex;flex-direction:column;gap:8px;font:400 9.5px var(--fm);letter-spacing:.06em;color:var(--ink60);max-width:560px}
 #log .lg{opacity:0}
 #log .lg span{color:var(--accent);margin-right:12px}
@@ -177,6 +245,7 @@ section{position:relative}
 .p-grid p{font-size:.92rem;line-height:1.55;color:var(--ink80);max-width:30ch}
 .p-foot{display:flex;justify-content:space-between;gap:2vw;flex-wrap:wrap;border-top:1px solid var(--hair);padding-top:15px;font:400 8.5px var(--fm);letter-spacing:.16em;color:var(--ink45)}
 .panel.intro{width:46vw;min-width:340px;border-left:none;justify-content:center}
+.panel.intro h2{font-size:clamp(2.6rem,6vw,5.6rem)}
 .panel.intro h3{font-size:clamp(2.6rem,6vw,5.6rem)}
 .panel.intro .toc{margin-top:6vh;display:grid;gap:12px;font:400 10px var(--fm);letter-spacing:.14em;color:var(--ink60)}
 .panel.intro .toc span{color:var(--accent);margin-right:14px}
@@ -263,6 +332,7 @@ footer b{color:var(--ink60);font-weight:500;font-variant-numeric:tabular-nums}
 #dbg .r{display:flex;justify-content:space-between;margin-bottom:5px}
 #dbg .r b{color:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
 #dbg .esc{margin-top:12px;color:var(--ink45)}
+@media(prefers-reduced-motion:reduce){.cue .ln::after,.virt .badge::before{animation:none!important}}
 </style>
 <noscript><style>#loader,#cur{display:none} body,a,button,.pillar,.lbl{cursor:auto!important}</style></noscript>
 <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script>
@@ -322,8 +392,8 @@ var k="1.1.14";function w(r,t,e){return Math.max(r,Math.min(t,e))}function _(r,t
   <a href="#about"><i></i><b>07</b> HUMAN</a><a href="#contact"><i></i><b>08</b> CONTACT</a>
 </nav>
 
-<div id="loader">
-  <div class="ld-top"><span>MUHAMMAD GHUFRAN ALI</div>
+<div id="loader" aria-hidden="true">
+  <div class="ld-top"><span>MUHAMMAD GHUFRAN ALI</span></div>
   <div class="ld-mid">
     <div class="ld-t">INITIALIZING SYSTEM</div>
     <div id="ldPct">0%</div>
@@ -390,6 +460,7 @@ var k="1.1.14";function w(r,t,e){return Math.max(r,Math.min(t,e))}function _(r,t
 
   <!-- SCALE -->
   <section id="scale" aria-label="Scale">
+    <h2 class="sr">Scale — a million records, one draw call</h2>
     <div class="stage">
       <div class="kick"><span class="idx">02</span><span>SCALE</span><span class="rule"></span><span class="rt" id="stgR">STRESS FIELD</span></div>
       <div class="foot-note"><span>THIS FIELD IS THE DEMO - <b id="fnPts" style="color:var(--ink)">…</b> POINTS · ONE DRAW CALL</span><span id="stg">01 - SEED</span></div>
@@ -468,7 +539,7 @@ var k="1.1.14";function w(r,t,e){return Math.max(r,Math.min(t,e))}function _(r,t
       <article class="panel intro">
         <div class="p-in">
           <div class="kick"><span class="idx">05</span><span>SELECTED WORK</span></div>
-          <h3>Systems, taken from problem<br>to <span class="acc">production.</span></h3>
+          <h2>Systems, taken from problem<br>to <span class="acc">production.</span></h2>
           <div class="toc">
             <span>01</span>TRACKMYLEAD - MULTI-TENANT CRM SUITE<br>
             <span>02</span>WINDYFLO - MULTI-CLOUD WORKFLOW PLATFORM<br>
@@ -645,7 +716,7 @@ const S={
   gFieldA:0, density:.0008, winOn:0, winA:0,
   gDataA:0, idxRing:0, cache:0, arc:0, flow:0, queryT:0, agg:0, resultP:0,
   gEvtA:0, pktT:0, c1:0,c2:0,c3:0, split:0, evtLabelA:0,
-  gThinkA:0, cDraw:[0,0,0,0], cFade:[1,1,1,1], tube:0,
+  gThinkA:0, tube:0,
   core2A:0, webA:0, fps:60
 };
 const st={calls:0,points:0,tris:0};
@@ -1075,11 +1146,14 @@ gsap.set('[data-intro]',{opacity:0,y:22});
 
 /* ============ 10. SCROLL CHOREOGRAPHY ============ */
 const IH=()=>innerHeight;
-/* HERO — decompose the core into architecture, then fly through it */
+/* HERO — decompose the core into architecture, then fly through it.
+   heroTl owns hero flags + module assembly only; the CAMERA is owned by the
+   single master timeline built in 10b (see the note there for why). */
 const heroTl=gsap.timeline({defaults:{ease:'none'},
   scrollTrigger:{trigger:'#hero',start:'top top',end:()=>'+='+IH()*(MOBILE?2.4:3),
     scrub:.5,pin:true,anticipatePin:1,invalidateOnRefresh:true,
-    onUpdate:s=>{ if(s.progress<.9)$('#fig01').style.opacity=clamp((s.progress-.4)*6,0,1); }}});
+    onUpdate:s=>{ const p=s.progress;
+      $('#fig01').style.opacity=Math.min(clamp((p-.4)*6,0,1),clamp((.86-p)*6,0,1)); }}});
 heroTl.to('.hero-inner',{opacity:0,y:-70,duration:.09,ease:'power1.in'},.04)
   .to('.cue',{opacity:0,duration:.04},.02)
   .to('.hmeta',{opacity:0,duration:.05},.04);
@@ -1089,20 +1163,10 @@ Object.values(modules).forEach(m=>{
 heroTl.to(S,{assemble:1,duration:.4},.08)
   .to(S,{coreAmp:.4,duration:.3},.1)
   .to(S,{labelA:1,duration:.14},.34)
-  .to(S,{cz:15.5,cy:1,duration:.42},.08)
-  .to(S,{ty:.2,duration:.42},.08)
-  .to(S,{cx:2.6,tx:.8,duration:.2},.5)
   .to(S,{labelA:0,duration:.05},.7)
-  .to(S,{cx:0,cy:.1,cz:2,tx:0,ty:-.8,tz:-6,duration:.16,ease:'power2.in'},.72)
   .to(S,{coreReveal:0,coreWireA:0,duration:.08},.74)
-  .to(S,{coreS:.1,duration:.1},.74)
-  .to(S,{cx:5.5,cy:-9,cz:-12,tx:0,ty:.5,tz:0,duration:.14,ease:'power1.inOut'},.88);
-
-/* ENGINEER — orbit the live architecture */
-/* ENGINEER — was: gsap.to(S,{cx:-7.5,...}) */
-gsap.fromTo(S,{cx:5.5,cy:-9,cz:-12,tx:0,ty:.5,tz:0},
-  {cx:-7.5,cy:-6.5,cz:-13,tx:0,ty:.3,tz:0,ease:'none',
-   scrollTrigger:{trigger:'#engineer',start:'top bottom',end:'bottom top',scrub:.6,invalidateOnRefresh:true}});
+  .to(S,{coreS:.1,duration:.1},.74);
+const heroTail={t:0}; heroTl.to(heroTail,{t:1,duration:.18},.84);  // keep timeline length 1.02 so flag timing is unchanged
 
 /* SCALE — 1K → 1M → virtualization */
 const cnt={v:1};
@@ -1121,10 +1185,7 @@ function scaleUI(p){
 const scaleTl=gsap.timeline({defaults:{ease:'none'},
   scrollTrigger:{trigger:'#scale',start:'top top',end:()=>'+='+IH()*4,scrub:.5,pin:true,
     anticipatePin:1,invalidateOnRefresh:true,onUpdate:s=>scaleUI(s.progress)}});
-/* SCALE — first tween of scaleTl, was: .to(S,{cx:0,cy:-58,...},0) */
-scaleTl.fromTo(S,{cx:-7.5,cy:-6.5,cz:-13,tx:0,ty:.3,tz:0},
-  {cx:0,cy:-58,cz:-34,tx:0,ty:-70,tz:-60,duration:.08,ease:'power1.inOut'},0)
-  .to(S,{heroA:0,duration:.05},0)
+scaleTl.to(S,{heroA:0,duration:.05},0)
   .to(S,{gFieldA:1,duration:.06},0)
   .to(cnt,{v:1000,duration:.14,onUpdate:()=>cntEl.textContent=wCnt()},.02)
   .to(S,{density:1000/FN,duration:.14},.02)
@@ -1134,12 +1195,11 @@ scaleTl.fromTo(S,{cx:-7.5,cy:-6.5,cz:-13,tx:0,ty:.3,tz:0},
   .to(S,{density:100000/FN,duration:.14},.3)
   .to(cnt,{v:1000000,duration:.14,onUpdate:()=>cntEl.textContent=wCnt()},.44)
   .to(S,{density:1,duration:.14},.44)
-  .to(S,{cy:-63,cz:-38,duration:.14},.44)
   .to(S,{winOn:1,winA:1,duration:.1},.58)
-  .to(cnt,{v:winCount||26666,duration:.12,onUpdate:()=>cntEl.textContent=wCnt()},.62)
-  .to(S,{cy:-49,cz:6,ty:-72,tx:0,tz:-58,duration:.28,ease:'power2.inOut'},.6);
+  .to(cnt,{v:winCount||26666,duration:.12,onUpdate:()=>cntEl.textContent=wCnt()},.62);
+const scaleTail={t:0}; scaleTl.to(scaleTail,{t:1,duration:.14},.74);  // keep timeline length .88
 
-/* DATA — query lifecycle */
+/* DATA — query lifecycle (flags only; camera lives in the master timeline) */
 const stepEls=$$('#steps li');
 function dataUI(p){
   const idx=p<.14?0:p<.28?1:p<.42?2:p<.58?3:p<.8?4:5;
@@ -1148,13 +1208,9 @@ function dataUI(p){
 gsap.timeline({defaults:{ease:'none'},
   scrollTrigger:{trigger:'#data',start:'top top',end:()=>'+='+IH()*3,scrub:.5,pin:true,
     anticipatePin:1,invalidateOnRefresh:true,onUpdate:s=>dataUI(s.progress)}})
-  /* DATA — first tween of dataTl, was: .to(S,{cx:0,cy:-39,...},0) */
-  .fromTo(S,{cx:0,cy:-49,cz:6,tx:0,ty:-72,tz:-58},
-    {cx:0,cy:-39,cz:-136,tx:1,ty:-40.5,tz:-168,duration:.1,ease:'power1.inOut'},0)
   .to(S,{gFieldA:0,duration:.05},0)
   .to(S,{gDataA:1,duration:.08},.04)
   .to(S,{flow:1,duration:.14},.06)
-  .to(S,{cy:-38.5,cz:-146,duration:.12},.1)
   .to(S,{idxRing:1,duration:.1},.14)
   .to(S,{queryT:1,duration:.12},.28)
   .to(S,{cache:1,arc:1,duration:.14},.42)
@@ -1171,36 +1227,42 @@ const evtTl=gsap.timeline({defaults:{ease:'none'},
     anticipatePin:1,invalidateOnRefresh:true,onUpdate:s=>evtUI(s.progress)}});
 evtTl.to(S,{gDataA:0,duration:.05},0)
   .to(S,{gEvtA:1,duration:.08},.02)
-  /* EVENTS — first tween of evtTl, was: .to(S,{cx:-9,cy:-38,...},0) */
-  .fromTo(S,{cx:0,cy:-38.5,cz:-146,tx:1,ty:-40.5,tz:-168},
-    {cx:-9,cy:-38,cz:-234,tx:-8,ty:-40,tz:-258,duration:.09,ease:'power1.inOut'},0)
   .to(S,{evtLabelA:1,duration:.06},.06)
   .to(S,{pktT:1,duration:.3,ease:'power1.inOut'},.1)
-  .to(S,{cx:-2.5,tx:1,duration:.35},.1)
   .to(S,{split:1,duration:.07},.42)
   .to('#log .lg',{opacity:1,duration:.04,stagger:.09},.12)
   .to(S,{c1:1,duration:.26},.48)
   .to(S,{c2:1,duration:.26},.52)
   .to(S,{c3:1,duration:.26},.56)
-  .to(S,{cx:4.5,cy:-37.5,cz:-232,tx:5.5,ty:-40,tz:-257,duration:.3,ease:'power1.inOut'},.48)
-  .to(S,{cx:5.5,cz:-234,tx:6,duration:.2},.8);
+  /* hand-off: the graph dims to a faint ghost so WORK's copy stays readable */
+  .to(S,{gEvtA:.16,evtLabelA:0,duration:.08},.9);
 
-/* WORK — horizontal gallery (vertical on mobile) */
-if(!MOBILE){
+/* WORK — horizontal gallery on desktop, stacked with reveals on touch.
+   gsap.matchMedia() rebuilds the pin when the breakpoint is crossed — a static
+   load-time check left the track horizontally translated after a desktop→mobile resize. */
+const mm=gsap.matchMedia();
+mm.add('(min-width: 821px) and (pointer: fine)',()=>{
   const track=$('.work-track');
   const dist=()=>track.scrollWidth-innerWidth;
   const workTween=gsap.to(track,{x:()=>-dist(),ease:'none',
     scrollTrigger:{trigger:'#work',start:'top top',end:()=>'+='+dist(),scrub:.5,pin:true,
       anticipatePin:1,invalidateOnRefresh:true}});
-  /* WORK (desktop) — was: gsap.to(S,{cx:12,...}) */
-gsap.fromTo(S,{cx:5.5,cy:-37.5,cz:-234,tx:6,ty:-40,tz:-257},
-  {cx:12,cy:-38,cz:-262,tx:16,ty:-40,tz:-285,ease:'none',
-   scrollTrigger:{trigger:'#work',start:'top top',end:()=>'+='+dist(),scrub:.6,invalidateOnRefresh:true}});
   $$('.panel').forEach(p=>{
     gsap.fromTo(p.querySelector('.p-in'),{x:90},{x:-90,ease:'none',
       scrollTrigger:{trigger:p,containerAnimation:workTween,start:'left right',end:'right left',scrub:true}});
   });
-}
+});
+mm.add('(max-width: 820px), (pointer: coarse)',()=>{
+  /* stacked panels get their own entrance on touch */
+  $$('.panel .p-in').forEach(el=>{
+    gsap.fromTo(el,{y:56},{y:0,duration:1,ease:'power3.out',
+      scrollTrigger:{trigger:el.closest('.panel'),start:'top 86%',once:true}});
+  });
+  /* no horizontal hall here: park the camera and sink the event graph out of the way */
+  ScrollTrigger.create({trigger:'#work',start:'top 70%',
+    onEnter:()=>gsap.to(S,{gEvtA:0,evtLabelA:0,duration:.7}),
+    onLeaveBack:()=>gsap.to(S,{gEvtA:1,evtLabelA:1,duration:.7})});
+});
 
 /* THINK — four paths, one survives */
 function thinkUI(p){
@@ -1211,43 +1273,112 @@ function thinkUI(p){
 const thinkTl=gsap.timeline({defaults:{ease:'none'},
   scrollTrigger:{trigger:'#think',start:'top top',end:()=>'+='+IH()*2.2,scrub:.5,pin:true,
     anticipatePin:1,invalidateOnRefresh:true,onUpdate:s=>thinkUI(s.progress)}});
-/* THINK — first tween of thinkTl, was: .to(S,{cx:0,cy:-39.5,...},0) */
-thinkTl.fromTo(S,{cx:12,cy:-38,cz:-262,tx:16,ty:-40,tz:-285},
-  {cx:0,cy:-39.5,cz:-296,tx:0,ty:-40,tz:-318,duration:.1,ease:'power1.inOut'},0)
-  .to(S,{gThinkA:1,duration:.08},.02)
+thinkTl.to(S,{gThinkA:1,duration:.08},.02)
   .to('#opt1',{opacity:1,y:0,duration:.05},.06)
-/* draw reveal via a proxy object */
-const cProxy={d:[0,0,0,0]};
-thinkTl.to(cProxy,{'d[0]':1,duration:.22},.06)
+/* draw reveal via scalar proxy keys — array-index keys like 'd[0]' are invalid tween
+   properties (GSAP logged "Missing plugin?" and skipped them), so the paths never drew */
+const cProxy={d0:0,d1:0,d2:0,d3:0,f0:1,f1:1,f2:1,f3:1};
+thinkTl.to(cProxy,{d0:1,duration:.22},.06)
   .to('#opt2',{opacity:1,y:0,duration:.05},.22)
-  .to(cProxy,{'d[1]':1,duration:.22},.22)
+  .to(cProxy,{d1:1,duration:.22},.22)
   .to('#opt3',{opacity:1,y:0,duration:.05},.38)
-  .to(cProxy,{'d[2]':1,duration:.22},.38)
-  .to(S,{'cFade[0]':.07,duration:.15},.3)
+  .to(cProxy,{d2:1,duration:.22},.38)
+  .to(cProxy,{f0:.07,duration:.15},.3)
   .to('#opt4',{opacity:1,y:0,duration:.05},.56)
-  .to(cProxy,{'d[3]':1,duration:.3},.56)
-  .to(S,{'cFade[2]':.07,duration:.15},.62)
+  .to(cProxy,{d3:1,duration:.3},.56)
+  .to(cProxy,{f2:.07,duration:.15},.62)
   .to(S,{tube:1,duration:.28},.58)
-  .to(S,{cx:1.2,duration:.9},.08)
-  .to(S,{core2A:1,duration:.16},.82)
-  .to(S,{cx:.5,cz:-301,tx:.6,duration:.18},.82);
+  .to(S,{core2A:1,duration:.16},.82);
 
-/* ABOUT — the person; world converges */
-/* ABOUT — was: gsap.to(S,{cz:-306,...}) */
-gsap.fromTo(S,{cz:-301,cy:-39.5,tx:.6},
-  {cz:-306,cy:-39.8,tx:.9,duration:1,ease:'none',
-   scrollTrigger:{trigger:'#about',start:'top bottom',end:'bottom top',scrub:.6,invalidateOnRefresh:true}});
+/* ABOUT / CONTACT — the person, then the finale. The camera drifts toward the
+   finale core (3.2,-40,-330) in the master timeline; here only the pulse and the
+   constellation builds. (The look-at previously aimed at tz:-285 — BEHIND the
+   core — so the finale core + web never actually entered the frame.) */
 ScrollTrigger.create({trigger:'#about',start:'top 60%',
   onEnter:()=>firePulse(finPos),onEnterBack:()=>firePulse(finPos)});
-
-/* CONTACT — network forms behind the headline */
-/* CONTACT — was: gsap.to(S,{cz:-309,...}) */
-gsap.fromTo(S,{cz:-306,cy:-39.8},
-  {cz:-309,cy:-39.9,duration:1,ease:'none',
-   scrollTrigger:{trigger:'#contact',start:'top bottom',end:'top top',scrub:.6,invalidateOnRefresh:true}});
+/* the constellation starts forming behind the ABOUT copy, completes at CONTACT */
+ScrollTrigger.create({trigger:'#about',start:'top 55%',
+  onEnter:()=>gsap.to(S,{webA:.5,duration:1.6,ease:'power2.out'}),
+  onLeaveBack:()=>gsap.to(S,{webA:0,duration:.8})});
 ScrollTrigger.create({trigger:'#contact',start:'top 78%',
   onEnter:()=>gsap.to(S,{webA:1,duration:1.6,ease:'power2.out'}),
   onLeaveBack:()=>gsap.to(S,{webA:0,duration:.6})});
+
+/* ============ 10b. MASTER CAMERA TIMELINE ============
+   ONE scrubbed timeline owns cx,cy,cz,tx,ty,tz for the entire page. Every keyframe
+   is a fromTo whose "from" is the previous keyframe's exact end, so the camera path
+   is deterministic no matter how the user arrives — slow scroll, fast flick, anchor
+   jump or window resize. Children of one timeline always render in order at the
+   current playhead, so late-started tweens can never capture stale values, and
+   children beyond the playhead are never rendered at all — the root cause of the
+   old bugs (empty hero at rest, sections whose 3D "arrived late", camera teleports
+   on resize) was many separate scrubbed tweens writing the same properties. */
+const camTl=gsap.timeline({defaults:{ease:'none'}});
+ScrollTrigger.create({start:0,end:'max',scrub:.6,animation:camTl});
+function buildCamera(){
+  const pins={};
+  ScrollTrigger.getAll().forEach(t=>{const el=t.trigger;
+    if(t.pin&&el&&el.id)pins[el.id]={start:t.start,end:t.end};});
+  if(!pins.hero)return;  // first layout hasn't happened yet; refresh will call us again
+  const VH=IH();
+  const scale =pins.scale ||{start:pins.hero.end+2*VH,end:pins.hero.end+6*VH};
+  const data  =pins.data  ||{start:scale.end,end:scale.end+4*VH};
+  const evt   =pins.events||{start:data.end,end:data.end+4*VH};
+  const work  =pins.work  ||{start:evt.end,end:evt.end+4*VH};
+  const think =pins.think ||{start:work.end,end:work.end+3.2*VH};
+  const aboutT=$('#about').offsetTop, contactT=$('#contact').offsetTop;
+  const FR={cx:0,cy:.6,cz:7.2,tx:0,ty:0,tz:0};          // rest state after the intro
+  camTl.clear();
+  /* HERO — pull back, pan, dive through the core, land behind the architecture */
+  const heroD=pins.hero.end, hm=q=>q/1.02*heroD;
+  camTl.fromTo(S,FR,{cz:15.5,cy:1,ty:.2,duration:hm(.42),ease:'power1.inOut',immediateRender:false},hm(.08))
+    .fromTo(S,{cx:0,tx:0},{cx:2.6,tx:.8,duration:hm(.2),immediateRender:false},hm(.5))
+    .fromTo(S,{cx:2.6,cy:1,cz:15.5,tx:.8,ty:.2,tz:0},
+      {cx:0,cy:.1,cz:2,tx:0,ty:-.8,tz:-6,duration:hm(.16),ease:'power2.in',immediateRender:false},hm(.72))
+    .fromTo(S,{cx:0,cy:.1,cz:2,tx:0,ty:-.8,tz:-6},
+      {cx:5.5,cy:-9,cz:-12,tx:0,ty:.5,tz:0,duration:hm(.14),ease:'power1.inOut',immediateRender:false},hm(.88));
+  /* ENGINEER — orbit the live architecture */
+  camTl.fromTo(S,{cx:5.5,cy:-9,cz:-12,tx:0,ty:.5,tz:0},
+    {cx:-7.5,cy:-6.5,cz:-13,tx:0,ty:.3,tz:0,duration:scale.start-VH-heroD,immediateRender:false},heroD);
+  /* SCALE — descend to the field as the section slides in, then drift through it */
+  camTl.fromTo(S,{cx:-7.5,cy:-6.5,cz:-13,tx:0,ty:.3,tz:0},
+    {cx:0,cy:-58,cz:-34,tx:0,ty:-70,tz:-60,duration:VH,ease:'power1.inOut',immediateRender:false},scale.start-VH)
+    .fromTo(S,{cy:-58,cz:-34},{cy:-63,cz:-38,duration:.14*(scale.end-scale.start),immediateRender:false},scale.start+.44*(scale.end-scale.start))
+    .fromTo(S,{cy:-63,cz:-38,ty:-70,tx:0,tz:-60},
+      {cy:-49,cz:6,ty:-72,tx:0,tz:-58,duration:.28*(scale.end-scale.start),ease:'power2.inOut',immediateRender:false},scale.start+.6*(scale.end-scale.start));
+  /* DATA — glide to the engine just before its pin starts, slow push-in inside */
+  camTl.fromTo(S,{cx:0,cy:-49,cz:6,tx:0,ty:-72,tz:-58},
+    {cx:0,cy:-38.5,cz:-146,tx:1,ty:-40.5,tz:-168,duration:data.start-scale.end,ease:'power1.inOut',immediateRender:false},scale.end)
+    .fromTo(S,{cz:-146},{cz:-152,duration:.5*(data.end-data.start),immediateRender:false},data.start+.2*(data.end-data.start));
+  /* EVENTS — glide to the graph, then the pan across the fan-out */
+  camTl.fromTo(S,{cx:0,cy:-38.5,cz:-152,tx:1,ty:-40.5,tz:-168},
+    {cx:-9,cy:-38,cz:-234,tx:-8,ty:-40,tz:-258,duration:evt.start-data.end,ease:'power1.inOut',immediateRender:false},data.end)
+    .fromTo(S,{cx:-9,tx:-8},{cx:-2.5,tx:1,duration:.35*(evt.end-evt.start),immediateRender:false},evt.start+.1*(evt.end-evt.start))
+    .fromTo(S,{cx:-2.5,cy:-38,cz:-234,tx:1,ty:-40,tz:-258},
+      {cx:4.5,cy:-37.5,cz:-232,tx:5.5,ty:-40,tz:-257,duration:.3*(evt.end-evt.start),ease:'power1.inOut',immediateRender:false},evt.start+.48*(evt.end-evt.start))
+    .fromTo(S,{cx:4.5,cz:-232,tx:5.5},{cx:5.5,cz:-234,tx:6,duration:.2*(evt.end-evt.start),immediateRender:false},evt.start+.8*(evt.end-evt.start));
+  /* WORK — drift along the hall while the panels cross */
+  camTl.fromTo(S,{cx:5.5,cy:-37.5,cz:-234,tx:6,ty:-40,tz:-257},
+    {cx:9,cy:-37.8,cz:-248,tx:11,ty:-40,tz:-270,duration:work.start-evt.end,ease:'power1.inOut',immediateRender:false},evt.end)
+    .fromTo(S,{cx:9,cy:-37.8,cz:-248,tx:11,ty:-40,tz:-270},
+      {cx:12,cy:-38,cz:-262,tx:16,ty:-40,tz:-285,duration:work.end-work.start,immediateRender:false},work.start);
+  /* THINK — swing to the four paths, then pan across the decision */
+  camTl.fromTo(S,{cx:12,cy:-38,cz:-262,tx:16,ty:-40,tz:-285},
+    {cx:0,cy:-39.5,cz:-296,tx:0,ty:-40,tz:-318,duration:think.start-work.end,ease:'power1.inOut',immediateRender:false},work.end)
+    .fromTo(S,{cx:0},{cx:1.2,duration:.9*(think.end-think.start),immediateRender:false},think.start+.08*(think.end-think.start))
+    .fromTo(S,{cx:1.2,cy:-39.5,cz:-296,tx:0,ty:-40,tz:-318},
+      {cx:.5,cz:-301,tx:1.6,ty:-40,tz:-324,duration:.18*(think.end-think.start),immediateRender:false},think.start+.82*(think.end-think.start));
+  /* ABOUT — the world converges on the finale core; CONTACT settles on it */
+  camTl.fromTo(S,{cx:.5,cy:-39.5,cz:-301,tx:1.6,ty:-40,tz:-324},
+    {cz:-312,cy:-39.9,tx:2.9,ty:-40,tz:-329.5,duration:contactT-VH-aboutT,immediateRender:false},aboutT)
+    .fromTo(S,{cx:.5,cy:-39.9,cz:-312,tx:2.9,ty:-40,tz:-329.5},
+      {cx:.5,cy:-40,cz:-316,tx:3.2,ty:-40,tz:-330,duration:VH,immediateRender:false},contactT-VH);
+  /* re-render at the current position so the rebuilt path applies instantly */
+  const max=Math.max(1,contactT);
+  camTl.totalTime(camTl.duration()*clamp(scrollY/max,0,1),true);
+}
+ScrollTrigger.addEventListener('refresh',buildCamera);
+buildCamera();  // pins may not exist yet — refresh (fired by the intro) builds for real
 
 /* ============ 11. GLOBAL UI WIRING ============ */
 /* progress hairline + header hide/show */
@@ -1256,11 +1387,23 @@ ScrollTrigger.create({start:0,end:'max',onUpdate:self=>{
   const h=$('#hdr');
   if(self.direction===1&&self.scroll()>160)h.classList.add('hide');else h.classList.remove('hide');
 }});
-/* rail + chapter awareness */
+/* rail + chapter awareness — driven by live section positions. The previous per-section
+   triggers used end:'bottom 55%', which spans only the section's own height (not its pin
+   span), so the rail went stale between pins. One updater keeps the chapter truthful. */
 const railLinks=$$('#rail a');
-[['#hero',0],['#engineer',0],['#scale',1],['#data',2],['#events',3],['#work',4],['#think',5],['#about',6],['#contact',7]]
-.forEach(([sel,i])=>ScrollTrigger.create({trigger:sel,start:'top 55%',end:'bottom 55%',
-  onToggle:s=>{if(s.isActive)railLinks.forEach((a,j)=>a.classList.toggle('on',j===i));}}));
+const chapters=['#hero','#scale','#data','#events','#work','#think','#about','#contact'];
+ScrollTrigger.create({start:0,end:'max',onUpdate:()=>{
+  let act=0;
+  chapters.forEach((sel,i)=>{ if($(sel).getBoundingClientRect().top<=innerHeight*.55) act=i; });
+  railLinks.forEach((a,j)=>a.classList.toggle('on',j===act));
+}});
+/* pillar hover → 3D highlight (event-driven; the old per-frame :hover polling ran every tick) */
+$$('.pillar').forEach(pl=>{
+  const ids=pl.dataset.hl.split(',');
+  const set=v=>ids.forEach(id=>{if(modules[id])modules[id].hlT=v;});
+  pl.addEventListener('pointerenter',()=>set(1));
+  pl.addEventListener('pointerleave',()=>set(0));
+});
 /* smooth anchors */
  $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
   e.preventDefault();const el=$(a.getAttribute('href'));if(!el)return;
@@ -1301,9 +1444,11 @@ document.addEventListener('pointerover',e=>{
     cur.classList.toggle('ext',!!(t.dataset&&t.dataset.cursor==='↗')||!!(t.closest&&t.closest('a[href^="http"]')));
   } else cur.classList.remove('act','ext');
 });
-/* core click — system pulse (+ easter egg) */
+/* core click — system pulse (+ easter egg). Gated on hero visibility: an invisible
+   mesh is still raycastable, so clicks in later sections fired phantom pulses. */
 let coreClicks=0,dbgOn=false;
 addEventListener('pointerdown',e=>{
+  if(!gHero.visible)return;
   if(e.target.closest('a,button,.pillar,.lbl,#hdr,#rail,#dbg,#loader'))return;
   raycaster.setFromCamera(mouseN,camera);
   if(raycaster.intersectObject(core).length){
@@ -1371,17 +1516,18 @@ function intro(){
     .add(()=>{document.body.classList.remove('locked');lenis&&lenis.start();},.7);
   setTimeout(tuneQuality,4000);
 }
-/* adaptive quality — a performance portfolio has to actually perform */
-let frames=0,fAcc=0;
+/* adaptive quality — a performance portfolio has to actually perform.
+   Re-sampled every 4s instead of once, so slow devices downgrade when they need to. */
 function tuneQuality(){
   if(S.fps<42&&DPR>1){DPR=Math.max(1,DPR*.7);renderer.setPixelRatio(DPR);
     fieldMat&&(fieldMat.uniforms.uPx.value=DPR);
-    dMat.uniforms.uPx.value=DPR;}                 // ← added line
+    dMat.uniforms.uPx.value=DPR;}
   if(S.fps<28&&fieldDraw===FN){fieldDraw=Math.floor(FN*.3);
     const g=gField.children[0];g&&g.geometry.setDrawRange(0,fieldDraw);
     $('#fnPts').textContent=fmt(fieldDraw)+' (ADAPTED)';}
 }
 boot();
+setInterval(tuneQuality,4000);
 
 /* ============ 13. RENDER LOOP ============ */
 const vA=new THREE.Vector3(),vB=new THREE.Vector3(),tmp=new THREE.Vector3(),lookV=new THREE.Vector3();
@@ -1510,8 +1656,9 @@ gsap.ticker.add((time,dms)=>{
   gThink.visible=S.gThinkA>.02;
   if(gThink.visible){
     thinkLines.forEach((l,i)=>{
-      l.geometry.setDrawRange(0,Math.floor(60*clamp(cProxy.d[i],0,1)));
-      l.material.opacity=thinkMats[i].base*S.gThinkA*S.cFade[i===0?0:i===2?2:1];
+      const d=cProxy['d'+i], f=cProxy['f'+(i===0?0:i===2?2:1)];
+      l.geometry.setDrawRange(0,Math.floor(60*clamp(d,0,1)));
+      l.material.opacity=thinkMats[i].base*S.gThinkA*f;
       if(i===3)l.material.opacity=.9*S.gThinkA*S.tube;
     });
     thinkStart.material.opacity=.6*S.gThinkA;
@@ -1544,11 +1691,6 @@ gsap.ticker.add((time,dms)=>{
     for(const k in modules)if(modules[k].g===l.anchor.parent)return modules[k].hl;
     return 0;
   }
-  /* pillar hover → 3D highlight */
-  $$('.pillar').forEach(pl=>{
-    const on=pl.matches(':hover');
-    pl.dataset.hl.split(',').forEach(id=>{if(modules[id])modules[id].hlT=on?1:0;});
-  });
   /* camera */
   par.x+=((mouseN.x*.55)-par.x)*.05;
   par.y+=((-mouseN.y*.32)-par.y)*.05;
@@ -1569,7 +1711,7 @@ gsap.ticker.add((time,dms)=>{
 addEventListener('resize',()=>{
   iw=innerWidth;ih=innerHeight;
   camera.aspect=iw/ih;camera.updateProjectionMatrix();
-  DPR=Math.min(devicePixelRatio||1,1.6);
+  DPR=Math.min(DPR,Math.min(devicePixelRatio||1,1.6));  // never re-raise an adaptively lowered DPR
   renderer.setPixelRatio(DPR);
   renderer.setSize(iw,ih,false);
   fieldMat&&(fieldMat.uniforms.uPx.value=DPR);
