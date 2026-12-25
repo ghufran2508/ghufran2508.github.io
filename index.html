@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Muhammad Ghufran Ali — Senior Software Developer · I Build Systems</title>
-<meta name="description" content="Senior full-stack engineer in Lahore, Pakistan building scalable products, distributed systems, cloud infrastructure, AI workflows and interactive experiences. React, Node.js, NestJS, Kubernetes, AWS, PostgreSQL, Redis, WebGL.">
+<meta name="description" content="Senior full-stack engineer building scalable products, distributed systems, cloud infrastructure, AI workflows, mobile apps and browser automation. React, Node.js, Laravel, Rust, Azure, Kubernetes, AWS, distributed systems, WebGL.">
 <meta name="author" content="Muhammad Ghufran Ali">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://ghufran2508.github.io/">
@@ -430,8 +430,8 @@ var k="1.1.14";function w(r,t,e){return Math.max(r,Math.min(t,e))}function _(r,t
       <li class="pillar" data-hl="client,api" data-reveal>
         <span class="p-idx">01</span>
         <div><h3>Product Engineering</h3>
-          <p>Interfaces that stay responsive at scale - React, Next.js and React Native frontends, design systems, and million-record virtualized data grids.</p>
-          <span class="p-tags">REACT · NEXT.JS · REACT NATIVE · VIRTUALIZATION</span></div>
+          <p>Interfaces that stay responsive at scale - React, Next.js, React Native frontends, an Android app with Expo, design systems, and million-record virtualized data grids.</p>
+          <span class="p-tags">REACT · NEXT.JS · REACT NATIVE · LARAVEL · VIRTUALIZATION</span></div>
         <span class="p-hint">INSPECT →</span>
       </li>
       <li class="pillar" data-hl="queue,workers" data-reveal>
@@ -444,15 +444,15 @@ var k="1.1.14";function w(r,t,e){return Math.max(r,Math.min(t,e))}function _(r,t
       <li class="pillar" data-hl="infra" data-reveal>
         <span class="p-idx">03</span>
         <div><h3>Cloud &amp; Infrastructure</h3>
-          <p>Kubernetes across AWS, Azure, GCP and bare metal - Helmfile orchestration, CloudNativePG, Redis Sentinel, CI/CD and air-gapped deployments.</p>
+          <p>Kubernetes across AWS, Azure, GCP and bare metal - Helmfile orchestration, CloudNativePG, Redis Sentinel, CI/CD and air-gapped deployments. AWS EC2 and S3, Azure Functions and Blob Storage.</p>
           <span class="p-tags">K8S · HELM / HELMFILE · AWS · AZURE · GCP</span></div>
         <span class="p-hint">INSPECT →</span>
       </li>
       <li class="pillar" data-hl="database" data-reveal>
         <span class="p-idx">04</span>
         <div><h3>Data / Automation / AI</h3>
-          <p>PostgreSQL and MongoDB optimization, compound indexing and lean aggregation, OCR pipelines, and Azure Foundry AI agents wired to real tools.</p>
-          <span class="p-tags">POSTGRESQL · MONGODB · OCR · AI AGENTS</span></div>
+          <p>PostgreSQL and MongoDB optimization, compound indexing and lean aggregation, OCR pipelines, Azure Foundry AI agents wired to real tools, AI scoring, and browser automation with Chrome extensions.</p>
+          <span class="p-tags">POSTGRESQL · MONGODB · OCR · AI AGENTS · BROWSER AUTOMATION</span></div>
         <span class="p-hint">INSPECT →</span>
       </li>
     </ul>
@@ -539,32 +539,86 @@ var k="1.1.14";function w(r,t,e){return Math.max(r,Math.min(t,e))}function _(r,t
       <article class="panel intro">
         <div class="p-in">
           <div class="kick"><span class="idx">05</span><span>SELECTED WORK</span></div>
-          <h2>Systems, taken from problem<br>to <span class="acc">production.</span></h2>
+          <h3>Systems, taken from problem<br>to <span class="acc">production.</span></h3>
           <div class="toc">
-            <span>01</span>TRACKMYLEAD - MULTI-TENANT CRM SUITE<br>
-            <span>02</span>WINDYFLO - MULTI-CLOUD WORKFLOW PLATFORM<br>
-            <span>03</span>ENTERPRISE DATA PLATFORM - 1M RECORDS<br>
-            <span>04</span>DOCUMENT INTELLIGENCE - OCR PIPELINE
+            <span>01</span>FIELD-SERVICE DISPATCH - MULTI-TENANT<br>
+            <span>02</span>LIVSMART - DISPATCH MANAGEMENT<br>
+            <span>03</span>TRACKMYLEAD - MULTI-TENANT CRM SUITE<br>
+            <span>04</span>PAPERWORK AUTOMATION - HEALTHCARE<br>
+            <span>05</span>E-SIGNATURE PLATFORM<br>
+            <span>06</span>WINDYFLO - MULTI-CLOUD WORKFLOW PLATFORM
           </div>
         </div>
       </article>
       <article class="panel" data-n="01">
         <div class="ghost" data-n="01"></div>
         <div class="p-in">
-          <div class="p-head"><span><b>P·01</b> - TRACKMYLEAD</span><span>MULTI-PLATFORM CRM SUITE</span></div>
+          <div class="p-head"><span><b>P·01</b> - DISPATCH PLATFORM</span><span>MULTI-TENANT FIELD SERVICE</span></div>
+          <h3>Field-Service<br>Dispatch</h3>
+          <div class="p-grid">
+            <div><h4>PROBLEM</h4><p>The next stage needs multi-tenancy, scheduling and customer profiles, which a single-tenant monolith has no seams for.</p></div>
+            <div><h4>DECISION</h4><p>Rebuild as a React SPA and NestJS API with tRPC, tenant isolation backed by row-level security.</p></div>
+            <div><h4>OUTCOME</h4><p>Staff tenant switching, role and per-user permissions, row-change auditing, public API, backups with restore drills and monitoring.</p></div>
+          </div>
+          <div class="p-foot"><span>ROLE - FULL-STACK DEVELOPER</span><span>REACT · NESTJS · TRPC · PRISMA · POSTGRES · BULLMQ</span></div>
+        </div>
+      </article>
+      <article class="panel" data-n="02">
+        <div class="ghost" data-n="02"></div>
+        <div class="p-in">
+          <div class="p-head"><span><b>P·02</b> - LIVSMART</span><span>DISPATCH MANAGEMENT SYSTEM</span></div>
+          <h3>LivSmart</h3>
+          <div class="p-grid">
+            <div><h4>PROBLEM</h4><p>Dispatchers, field agents and admins needed one shared view of orders, routes and job status.</p></div>
+            <div><h4>DECISION</h4><p>Laravel and Livewire with PostGIS for location, role-guarded routes, Twilio calling and photos on S3.</p></div>
+            <div><h4>OUTCOME</h4><p>Orders go from assignment to completion with maps, drag-and-drop dispatch building, e-signatures and PDFs. Deployed on AWS EC2.</p></div>
+          </div>
+          <div class="p-foot"><span>ROLE - FULL-STACK DEVELOPER</span><span>LARAVEL · LIVEWIRE · POSTGIS · LEAFLET · TWILIO · AWS</span></div>
+        </div>
+      </article>
+      <article class="panel" data-n="03">
+        <div class="ghost" data-n="03"></div>
+        <div class="p-in">
+          <div class="p-head"><span><b>P·03</b> - TRACKMYLEAD</span><span>MULTI-PLATFORM CRM SUITE</span></div>
           <h3>TrackMyLead</h3>
           <div class="p-grid">
             <div><h4>PROBLEM</h4><p>Lead data lived in three places. the app, the CRM, the ad platforms. Sync was manual, slow, and easy to forget.</p></div>
             <div><h4>DECISION</h4><p>Let the API answer fast and push everything else into the background — an event pipeline driven by webhooks, multi-tenant by design.</p></div>
             <div><h4>OUTCOME</h4><p>CRM and ad platforms stay in sync asynchronously; tenant credentials AES-256 encrypted; SQL reporting sandboxed per tenant.</p></div>
           </div>
-          <div class="p-foot"><span>ROLE - ARCHITECT &amp; FULL-STACK DEVELOPER</span><span>TURBOREPO · NEXT.JS · NESTJS · REACT NATIVE · BULLMQ · REDIS</span></div>
+          <div class="p-foot"><span>ROLE - ARCHITECT &amp; FULL-STACK DEVELOPER</span><span>TURBOREPO · NEXT.JS · NESTJS · REACT NATIVE (ANDROID APP) · BULLMQ · REDIS</span></div>
         </div>
       </article>
-      <article class="panel" data-n="02">
-        <div class="ghost" data-n="02"></div>
+      <article class="panel" data-n="04">
+        <div class="ghost" data-n="04"></div>
         <div class="p-in">
-          <div class="p-head"><span><b>P·02</b> - WINDYFLO</span><span>WORKFLOW AUTOMATION PLATFORM</span></div>
+          <div class="p-head"><span><b>P·04</b> - PAPERWORK AUTOMATION</span><span>HEALTHCARE BACK OFFICE</span></div>
+          <h3>One Run,<br>Three Systems</h3>
+          <div class="p-grid">
+            <div><h4>PROBLEM</h4><p>Staff carried each appointment by hand through a CRM, a medical chart system and a government disability form.</p></div>
+            <div><h4>DECISION</h4><p>A Chrome extension drives the logged-in browser while a small local server orchestrates the steps, visible to the operator.</p></div>
+            <div><h4>OUTCOME</h4><p>Appointment to chart note to form to patient text message, run step by step on Windows or Mac.</p></div>
+          </div>
+          <div class="p-foot"><span>ROLE - AUTOMATION ENGINEER</span><span>TYPESCRIPT · CHROME EXTENSION · NODE.JS · AI NOTES</span></div>
+        </div>
+      </article>
+      <article class="panel" data-n="05">
+        <div class="ghost" data-n="05"></div>
+        <div class="p-in">
+          <div class="p-head"><span><b>P·05</b> - E-SIGNATURE</span><span>LEGAL DOCUMENT WORKFLOW</span></div>
+          <h3>Sign Once</h3>
+          <div class="p-grid">
+            <div><h4>PROBLEM</h4><p>A law practice needed templated legal documents prepared, signed and recorded without a third-party signing service.</p></div>
+            <div><h4>DECISION</h4><p>A CRM webhook builds the document from a template. A guarded state machine makes a signed document final.</p></div>
+            <div><h4>OUTCOME</h4><p>Recipient signs from a link; a PDF with a signature certificate lands in Azure Blob Storage and the CRM is notified.</p></div>
+          </div>
+          <div class="p-foot"><span>ROLE - FULL-STACK DEVELOPER</span><span>REACT · EXPRESS · PRISMA · PUPPETEER · AZURE BLOB</span></div>
+        </div>
+      </article>
+      <article class="panel" data-n="06">
+        <div class="ghost" data-n="06"></div>
+        <div class="p-in">
+          <div class="p-head"><span><b>P·06</b> - WINDYFLO</span><span>WORKFLOW AUTOMATION PLATFORM</span></div>
           <h3>WindyFlo</h3>
           <div class="p-grid">
             <div><h4>PROBLEM</h4><p>A visual workflow builder that had to run identically on managed clouds and customer-controlled infrastructure.</p></div>
@@ -574,30 +628,24 @@ var k="1.1.14";function w(r,t,e){return Math.max(r,Math.min(t,e))}function _(r,t
           <div class="p-foot"><span>ROLE - PLATFORM ENGINEER</span><span>KUBERNETES · HELM / HELMFILE · DOCKER · MULTI-CLOUD</span></div>
         </div>
       </article>
-      <article class="panel" data-n="03">
-        <div class="ghost" data-n="03"></div>
+      <article class="panel index">
         <div class="p-in">
-          <div class="p-head"><span><b>P·03</b> - ENTERPRISE DATA</span><span>OPERATIONAL DATA AT SCALE</span></div>
-          <h3>The Million-<br>Record Grid</h3>
-          <div class="p-grid">
-            <div><h4>PROBLEM</h4><p>Operational grids with 1,000,000+ records that froze interfaces and crushed databases.</p></div>
-            <div><h4>DECISION</h4><p>Virtualize the viewport, compound-index the queries, aggregate server-side, cache the hot paths in Redis.</p></div>
-            <div><h4>OUTCOME</h4><p>Million-record datasets stay interactive - responsive UX at a scale where interfaces usually give up.</p></div>
-          </div>
-          <div class="p-foot"><span>ROLE - SENIOR FULL-STACK DEVELOPER</span><span>REACT · POSTGRESQL · MONGODB · REDIS · VIRTUALIZATION</span></div>
-        </div>
-      </article>
-      <article class="panel" data-n="04">
-        <div class="ghost" data-n="04"></div>
-        <div class="p-in">
-          <div class="p-head"><span><b>P·04</b> - DOCUMENT INTELLIGENCE</span><span>OCR AUTOMATION PIPELINE</span></div>
-          <h3>Image → Structure</h3>
-          <div class="p-grid">
-            <div><h4>PROBLEM</h4><p>Documents manually retyped into spreadsheets - hours lost, errors guaranteed.</p></div>
-            <div><h4>DECISION</h4><p>Treat OCR as a pipeline, not a library call - OpenCV pre-processing feeding Tesseract, extraction validated before export.</p></div>
-            <div><h4>OUTCOME</h4><p>Image → structured data → Excel, unattended. Selenium browser automation extends it end-to-end.</p></div>
-          </div>
-          <div class="p-foot"><span>ROLE - AUTOMATION ENGINEER</span><span>PYTHON · TESSERACT · OPENCV · SELENIUM</span></div>
+          <div class="p-head"><span><b>+</b> - MORE WORK</span><span>PROJECT INDEX</span></div>
+          <ul class="p-index">
+            <li class="pi"><b>GEDO Website</b><span><a class="ext" href="https://gedointl.com" target="_blank" rel="noopener">gedointl.com ↗</a> - B2B export development company.</span></li>
+            <li class="pi"><b>Rebate Application Bot</b><span>Browser bot that submits utility rebate applications from CRM leads.</span></li>
+            <li class="pi"><b>Accounting Data Sync</b><span>Built to sync client status and proposal values into a CRM.</span></li>
+            <li class="pi"><b>CRM Platform</b><span>Self-hosted monorepo with Postgres, Redis and object storage.</span></li>
+            <li class="pi"><b>Purchase Email Tracker</b><span>Multi-tenant dashboard of orders and shipping from Gmail.</span></li>
+            <li class="pi"><b>Rental Booking Site</b><span>Direct-booking redesign for vacation cabins.</span></li>
+            <li class="pi"><b>AI Call Scoring</b><span>Scores call transcripts against an editable checklist.</span></li>
+            <li class="pi"><b>Unsubscribe Sync</b><span>Azure Functions that carry email opt-outs from one platform to another.</span></li>
+            <li class="pi"><b>Marketing Analytics</b><span>Ad spend and marketing reporting dashboard.</span></li>
+            <li class="pi"><b>Lead Source Dashboard</b><span>Live appointment outcomes across 11 lead sources.</span></li>
+            <li class="pi"><b>Funeral Home CRM Sync</b><span>Moves case records into the CRM.</span></li>
+            <li class="pi"><b>Million-Record Grid</b><span>Virtualized, indexed and cached operational data.</span></li>
+            <li class="pi"><b>Document OCR</b><span>Tesseract and OpenCV pipeline from image to Excel.</span></li>
+          </ul>
         </div>
       </article>
     </div>
